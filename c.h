@@ -13,6 +13,21 @@ typedef struct
     int y;
 } User;
 
+void calculate_gross_salary()
+{
+	double hours;
+	double hourly_rate;
+
+	printf("Enter hours worked: ");
+	scanf("%lf", &hours);
+
+	printf("Enter hourly rate: ");
+	scanf("%lf", &hourly_rate);
+
+	double salary = hours * hourly_rate;
+	printf("Salary: %.2f\n", salary);
+}
+
 void calculate_area_circumference()
 {
 	double radius;
