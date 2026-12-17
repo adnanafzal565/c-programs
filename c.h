@@ -13,6 +13,23 @@ typedef struct
     int y;
 } User;
 
+void math_expressions()
+{
+	double u = 10;
+	double v = 20;
+	double w = 30;
+
+	double answer = sqrt(u + v) * (w * w);
+	printf("Answer: %.2f\n", answer);
+
+	double x = 20;
+	double y = 10;
+
+	double difference = x - y;
+	answer = sqrt(difference * difference * difference);
+	printf("Answer: %.2f\n", answer);
+}
+
 void calculate_gross_salary()
 {
 	double hours;

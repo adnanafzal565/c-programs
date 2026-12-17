@@ -8,6 +8,7 @@
 #include <stdbool.h>
 #include <stdlib.h>
 #include <string.h>
+#include <math.h>
 #include "c.h"
 
 // static const int N = 5;
@@ -21,7 +22,8 @@
 
 int main(int argc, char *argv[])
 {
-	calculate_gross_salary();
+	math_expressions();
+	// calculate_gross_salary();
 	// calculate_area_circumference();
 
     // int *ptr = malloc(10 * sizeof *ptr);
