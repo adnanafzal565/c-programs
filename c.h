@@ -1,3 +1,5 @@
+#define PI 3.14159
+
 struct Node
 {
     struct Node *next;
@@ -10,6 +12,20 @@ typedef struct
     int x;
     int y;
 } User;
+
+void calculate_area_circumference()
+{
+	double radius;
+	
+	printf("Enter radius: ");
+	scanf("%lf", &radius);
+
+	double area = PI * (radius * radius);
+	double circumference = 2 * PI * radius;
+
+	printf("Area: %.4f\n", area);
+	printf("Circumference: %.4f\n", circumference);
+}
 
 void read_file(char *file_name)
 {

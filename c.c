@@ -21,6 +21,8 @@
 
 int main(int argc, char *argv[])
 {
+	calculate_area_circumference();
+
     // int *ptr = malloc(10 * sizeof *ptr);
     // if (ptr == NULL)
     // {
